@@ -1,1 +1,1 @@
-# Bienvenue à l'Université Catholique de l'Afrique de l'Ouest Unité Universitaire à Ucao-UUBa#
+# Bienvenue à l'Université Catholique de l'Afrique de l'Ouest Unité Universitaire à Ucao-UUBa
