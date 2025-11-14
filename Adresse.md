@@ -1,0 +1,1 @@
+Hamdallaye,Bamako,Bamako,Mali
